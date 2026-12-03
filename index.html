@@ -3,56 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#140914">
-<meta property="og:title" content="Happy Birthday, Meri Joya ❤️">
-<meta property="og:description" content="4 December · Ek chhota sa surprise, Anish ki taraf se.">
+<meta name="theme-color" content="#0e050e">
+<meta property="og:title" content="Happy 21st Birthday, Meri Joya ❤️">
+<meta property="og:description" content="4 December 2005 · Sirf Joya ke liye, Anish ki taraf se.">
 <meta property="og:image" content="https://glamifyshopin-lang.github.io/joya-birthday/assets/photos/couple-portrait.jpg">
 <title>Joya — Meri Chhoti Si Duniya ♡</title>
 <style>
-:root{--bg:#140914;--card:#231020;--pink:#f3b9cf;--rose:#d8759d;--gold:#f4c78c;--cream:#fff3f6;--muted:#dcc0cc;--line:#6f3c56}
+:root{--bg:#0e050e;--wine:#220a1c;--pink:#f6bed6;--rose:#d8759d;--gold:#f5cfa0;--cream:#fff4f7;--muted:#dec4cf;--line:rgba(245,207,160,.28)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
-button{font:inherit;cursor:pointer;touch-action:manipulation}
-.wrap{width:min(920px,92%);margin:auto;position:relative;z-index:2}
-.screen{min-height:86svh;display:grid;place-items:center;padding:58px 0;position:relative;overflow:hidden;border-bottom:1px solid #291225}
+body{margin:0;background:radial-gradient(circle at 50% 0%,#2b0c22 0%,#120612 52%,#0b040c 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;touch-action:manipulation}
+button{cursor:pointer}
+#starCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.wrap{width:min(940px,92%);margin:auto;position:relative;z-index:2}
+.screen{min-height:86svh;display:grid;place-items:center;padding:58px 0;position:relative;overflow:hidden;border-bottom:1px solid rgba(246,190,214,.09)}
 .center{text-align:center}
-.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:10px Arial,sans-serif;color:var(--pink);opacity:.9}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:10px Arial,sans-serif;color:var(--gold);opacity:.92}
 h1,h2,h3,p{margin-top:0}
-h1{font-size:clamp(36px,8vw,72px);line-height:1.05;font-weight:400;margin:12px 0;color:#ffe5ee;text-shadow:0 6px 32px rgba(216,117,157,.3)}
-h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 12px}
-.lead{font-size:clamp(15px,2.5vw,18px);line-height:1.72;color:var(--muted);max-width:580px;margin:0 auto 18px}
+h1{font-size:clamp(35px,8vw,70px);line-height:1.05;font-weight:400;margin:12px 0;background:linear-gradient(135deg,#fff4f7 15%,#f6bed6 58%,#f5cfa0 100%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 6px 26px rgba(216,117,157,.28))}
+h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe8f0;margin:10px 0 12px}
+.lead{font-size:clamp(15px,2.5vw,18px);line-height:1.74;color:var(--muted);max-width:590px;margin:0 auto 18px}
 .script{font-style:italic;color:var(--pink)}
-.rule{width:68px;height:1px;background:linear-gradient(90deg,transparent,#d8759d,transparent);margin:16px auto}
-.hint{font:10px Arial,sans-serif;letter-spacing:.14em;color:#be92a6;margin-top:10px;text-transform:uppercase}
+.rule{width:76px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:16px auto}
+.hint{font:10px Arial,sans-serif;letter-spacing:.14em;color:#c99fb2;margin-top:10px;text-transform:uppercase}
 .hidden{display:none!important}
-.badge-20{display:inline-block;padding:6px 14px;border:1px solid #965774;border-radius:99px;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#ffd8e7;background:rgba(46,20,40,.7);margin-bottom:12px}
+.badge-21{display:inline-block;padding:6px 15px;border:1px solid var(--line);border-radius:99px;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);background:rgba(38,13,32,.75);margin-bottom:12px}
 
-.bg-photo{position:absolute;inset:-6%;background-repeat:no-repeat;opacity:.12;filter:blur(2px) saturate(.9);pointer-events:none;z-index:0;transform:scale(1.04)}
-.screen:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(34,14,31,.42) 0%,rgba(20,9,20,.93) 78%);pointer-events:none;z-index:1}
+.bg-photo{position:absolute;inset:-6%;background-repeat:no-repeat;opacity:.11;filter:blur(2.5px) saturate(.9);pointer-events:none;z-index:0;transform:scale(1.04)}
+.screen:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(28,10,24,.38) 0%,rgba(12,4,12,.92) 80%);pointer-events:none;z-index:1}
 
-.sound-pill{position:fixed;top:12px;right:12px;z-index:45;border:1px solid #8a4b6a;background:rgba(28,12,26,.85);color:#ffdbe8;border-radius:99px;padding:7px 13px;font:12px Arial,sans-serif;backdrop-filter:blur(6px)}
-.sound-pick{position:fixed;top:48px;right:12px;z-index:45;background:rgba(28,12,26,.92);border:1px solid #8a4b6a;color:#ffdbe8;border-radius:99px;padding:6px 12px;font:11px Arial,sans-serif;cursor:pointer}
+.sound-pill{position:fixed;top:12px;right:12px;z-index:45;border:1px solid var(--line);background:rgba(24,9,21,.86);color:#ffe2ec;border-radius:99px;padding:7px 14px;font:12px Arial,sans-serif;backdrop-filter:blur(8px)}
 
-.btn{border:1px solid #d98eae;background:linear-gradient(145deg,#5a2040,#321226);color:#fff2f6;border-radius:99px;padding:12px 24px;transition:transform .22s,box-shadow .22s,background .22s;box-shadow:0 10px 26px #0007;margin:5px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
-.btn:hover{transform:translateY(-2px);background:linear-gradient(145deg,#782b55,#461834)}
+.btn{border:1px solid rgba(245,207,160,.45);background:linear-gradient(145deg,#611c3f,#320e24);color:#fff4f7;border-radius:99px;padding:12px 24px;transition:transform .22s,box-shadow .22s,background .22s;box-shadow:0 10px 28px #0008;margin:5px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn:hover{transform:translateY(-2px);background:linear-gradient(145deg,#822653,#4a1535);box-shadow:0 12px 30px rgba(245,207,160,.22)}
 .btn:active{transform:scale(.96)}
-.btn.heart-glow{background:linear-gradient(145deg,#a72a4f,#611836);border-color:#f6c3d7;padding:15px 28px;font-size:17.5px;animation:pulseGlow 2.2s ease-in-out infinite}
-@keyframes pulseGlow{0%,100%{box-shadow:0 0 18px rgba(243,185,207,.35),0 10px 28px #0008}50%{box-shadow:0 0 38px rgba(243,185,207,.75),0 12px 34px #0009}}
+.btn.heart-glow{background:linear-gradient(145deg,#a7274e,#5c1432);border-color:#f5cfa0;padding:15px 28px;font-size:17px;animation:pulseGlow 2.3s ease-in-out infinite}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 18px rgba(245,207,160,.32),0 10px 28px #0008}50%{box-shadow:0 0 38px rgba(246,190,214,.68),0 12px 34px #0009}}
 
-.heart-svg{width:82px;height:82px;margin:0 auto 14px;display:block;filter:drop-shadow(0 0 24px rgba(243,185,207,.5));animation:beat 1.6s ease-in-out infinite}
-@keyframes beat{50%{transform:scale(1.18)}}
-.particle{position:fixed;pointer-events:none;z-index:70;animation:particleFly 2.2s cubic-bezier(.16,.8,.3,1) forwards}
-@keyframes particleFly{0%{opacity:1;transform:translate(0,0) scale(.6) rotate(0)}100%{opacity:0;transform:translate(var(--tx),var(--ty)) scale(1.38) rotate(var(--rot))}}
+/* Lock Screen */
+#lockScreen{min-height:100svh;display:grid;place-items:center;padding:24px;position:relative;z-index:5}
+.lock-card{width:min(460px,94%);background:linear-gradient(155deg,rgba(42,14,36,.92),rgba(18,6,17,.95));border:1px solid var(--line);border-radius:28px;padding:clamp(26px,5vw,42px);box-shadow:0 30px 90px #000a,inset 0 0 40px rgba(245,207,160,.06);text-align:center;backdrop-filter:blur(12px)}
+.lock-card.shake{animation:shake .4s ease}
+@keyframes shake{25%{transform:translateX(-8px)}50%{transform:translateX(8px)}75%{transform:translateX(-5px)}}
+.key-svg{width:76px;height:76px;margin:0 auto 12px;display:block;filter:drop-shadow(0 0 20px rgba(245,207,160,.45));transition:transform .8s ease}
+.lock-card.unlocked .key-svg{transform:rotate(360deg) scale(1.25)}
+.pass-input{width:100%;max-width:270px;margin:14px auto 8px;display:block;text-align:center;padding:13px 16px;border-radius:99px;border:1px solid rgba(245,207,160,.45);background:rgba(14,5,14,.85);color:#fff4f7;font-size:16px;letter-spacing:.12em;outline:none}
+.pass-input:focus{border-color:var(--gold);box-shadow:0 0 22px rgba(245,207,160,.25)}
+.lock-err{color:#ff9bb7;font-size:13px;min-height:20px;margin-bottom:6px}
 
+.particle{position:fixed;pointer-events:none;z-index:70;animation:particleFly 2.3s cubic-bezier(.16,.8,.3,1) forwards}
+@keyframes particleFly{0%{opacity:1;transform:translate(0,0) scale(.6) rotate(0)}100%{opacity:0;transform:translate(var(--tx),var(--ty)) scale(1.4) rotate(var(--rot))}}
+
+/* Cards & Accurate Photo Crops */
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
 .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
-.card{border:1px solid #7d4a64;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 16px 38px #0007;cursor:pointer}
-.crop{width:100%;background-repeat:no-repeat;background-color:#1a0c18;position:relative;overflow:hidden}
+.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:rgba(34,13,30,.9);box-shadow:0 16px 40px #0008;cursor:pointer;transition:transform .3s}
+.card:hover{transform:translateY(-3px)}
+.crop{width:100%;background-repeat:no-repeat;background-color:#150814;position:relative;overflow:hidden}
 .p34{aspect-ratio:3/4}.p43{aspect-ratio:4/3}.p11{aspect-ratio:1/1}
 .c-joya{background-image:url('assets/photos/couple-portrait.jpg');background-size:202% auto;background-position:1% 32%}
 .c-anish{background-image:url('assets/photos/couple-portrait.jpg');background-size:202% auto;background-position:99% 32%}
 .c-full{background-image:url('assets/photos/couple-portrait.jpg');background-size:cover;background-position:center}
+.c-heart-real{background-image:url('assets/photos/hands-heart.jpg.jpg');background-size:cover;background-position:center}
 .c-m1{background-image:url('assets/photos/memories-collage-1.jpg');background-size:204% auto;background-position:1% 8%}
 .c-m2{background-image:url('assets/photos/memories-collage-1.jpg');background-size:204% auto;background-position:99% 12%}
 .c-m3{background-image:url('assets/photos/memories-collage-1.jpg');background-size:204% auto;background-position:1% 88%}
@@ -61,7 +74,6 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
 .c-p2{background-image:url('assets/photos/personal-collage.jpg');background-size:202% auto;background-position:99% 9%}
 .c-p3{background-image:url('assets/photos/personal-collage.jpg');background-size:202% auto;background-position:1% 91%}
 .c-p4{background-image:url('assets/photos/personal-collage.jpg');background-size:202% auto;background-position:99% 91%}
-.c-h1{background-image:url('assets/photos/hands-collage.jpg');background-size:200% auto;background-position:1% 11%}
 .c-h2{background-image:url('assets/photos/hands-collage.jpg');background-size:198% auto;background-position:99% 12%}
 .c-h3{background-image:url('assets/photos/hands-collage.jpg');background-size:102% auto;background-position:50% 50%}
 .c-h4{background-image:url('assets/photos/hands-collage.jpg');background-size:200% auto;background-position:1% 92%}
@@ -69,63 +81,83 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
 .c-boy1{background-image:url('assets/photos/his-portraits.jpg');background-size:185% auto;background-position:18% 12%}
 .c-hug1{background-image:url('assets/photos/memories-collage-2.jpg');background-size:158% auto;background-position:6% 8%}
 .c-hug2{background-image:url('assets/photos/memories-collage-2.jpg');background-size:350% auto;background-position:49% 95%}
-.c-hug3{background-image:url('assets/photos/memories-collage-2.jpg');background-size:280% auto;background-position:95% 94%}
 .c-sp1{background-image:url('assets/photos/special-collage.jpg');background-size:202% auto;background-position:1% 8%}
 .c-sp2{background-image:url('assets/photos/special-collage.jpg');background-size:202% auto;background-position:1% 92%}
+/* New 8-Photo Couple Collage (3 cols x 3 rows) */
+.c-n1{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:0% 2%}
+.c-n2{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:50% 2%}
+.c-n3{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:100% 3%}
+.c-n4{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:0% 51%}
+.c-n5{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:50% 52%}
+.c-n6{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:100% 51%}
+.c-n7{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:0% 98%}
+.c-n8{background-image:url('assets/photos/new-couple-collage.jpg.jpg');background-size:306% auto;background-position:100% 98%}
 .cap{padding:11px 14px;color:#eed0dd;font-size:14px;line-height:1.45;text-align:center}
 
-.carousel{position:relative;max-width:450px;margin:18px auto 8px;border:1px solid #8a4e6b;border-radius:22px;overflow:hidden;background:#1f0e1d;box-shadow:0 22px 58px #0008}
+/* Anish Video Reels */
+.reel-vid{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#120612}
+
+/* Carousel & Lightbox */
+.carousel{position:relative;max-width:450px;margin:18px auto 8px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#1c0a1a;box-shadow:0 22px 58px #0008}
 .slides{display:flex;transition:transform .6s cubic-bezier(.22,.8,.22,1);touch-action:pan-y}
 .slide{min-width:100%;display:flex;flex-direction:column;cursor:pointer}
 .slide .crop{transition:transform 6s ease}
 .slide.active .crop{transform:scale(1.04)}
-.slide-cap{padding:12px 16px;background:linear-gradient(180deg,#2b1528,#200f1e);border-top:1px solid #593047;color:#f6d9e5;font-size:14.5px}
-.slide-tag{display:block;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);margin-bottom:3px}
-.car-btn{position:absolute;top:40%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:1px solid #d98eae;background:rgba(24,10,23,.82);color:#fff;font-size:19px;display:grid;place-items:center;z-index:4}
+.slide-cap{padding:12px 16px;background:linear-gradient(180deg,#2a1225,#1c0b19);border-top:1px solid rgba(245,207,160,.2);color:#f6d9e5;font-size:14.5px}
+.slide-tag{display:block;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+.car-btn{position:absolute;top:40%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:rgba(20,7,18,.84);color:#fff;font-size:19px;display:grid;place-items:center;z-index:4}
 .car-prev{left:10px}.car-next{right:10px}
-.dots{display:flex;justify-content:center;gap:7px;padding:10px;background:#190c17}
-.dot{width:8px;height:8px;border-radius:50%;border:0;background:#6b3c54;padding:0}
-.dot.active{background:var(--pink);transform:scale(1.3)}
+.dots{display:flex;justify-content:center;gap:6px;padding:10px;background:#150713;flex-wrap:wrap}
+.dot{width:7px;height:7px;border-radius:50%;border:0;background:#6b3c54;padding:0}
+.dot.active{background:var(--gold);transform:scale(1.35)}
 
-#lightbox{position:fixed;inset:0;z-index:80;background:rgba(12,5,12,.94);display:grid;place-items:center;padding:20px;backdrop-filter:blur(8px)}
-.lb-box{width:min(460px,92vw);border:1px solid #965774;border-radius:20px;overflow:hidden;background:#1e0d1c;box-shadow:0 24px 80px #000}
-.lb-close{position:fixed;top:16px;right:16px;width:42px;height:42px;border-radius:50%;border:1px solid #d98eae;background:#2f1328;color:#fff;font-size:20px}
+#lightbox{position:fixed;inset:0;z-index:80;background:rgba(10,4,10,.94);display:grid;place-items:center;padding:20px;backdrop-filter:blur(8px)}
+.lb-box{width:min(460px,92vw);border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#1e0d1c;box-shadow:0 24px 80px #000}
+.lb-close{position:fixed;top:16px;right:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#2f1328;color:#fff;font-size:20px}
 
-/* 3-Step Stage: 1. Animation -> 2. Real Photo -> 3. Muted Video */
-.cine-stage{position:relative;max-width:520px;aspect-ratio:4/3;margin:18px auto 14px;border:1px solid #965774;border-radius:22px;overflow:hidden;background:#180a16;box-shadow:0 24px 60px #0008}
+/* 3-Step Stage */
+.cine-stage{position:relative;max-width:520px;aspect-ratio:4/3;margin:18px auto 14px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#150814;box-shadow:0 24px 60px #0008}
 .cine-stage canvas{width:100%;height:100%;display:block;position:relative;z-index:1}
-.real-photo-layer{position:absolute;inset:0;z-index:2;opacity:0;transform:scale(1.04);transition:opacity 1.2s ease,transform 3.5s ease;pointer-events:none;background:#160914;padding:10px}
+.real-photo-layer{position:absolute;inset:0;z-index:2;opacity:0;transform:scale(1.04);transition:opacity 1.2s ease,transform 3.5s ease;pointer-events:none;background:#150814;padding:10px}
 .cine-stage.show-real .real-photo-layer{opacity:1;transform:scale(1)}
-.real-photo-layer .crop{width:100%;height:100%;aspect-ratio:auto;border-radius:14px;border:1px solid rgba(243,185,207,.35)}
-.real-badge{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(18,7,17,.84);border:1px solid #c27699;color:#ffe6ef;padding:6px 15px;border-radius:99px;font-size:12.5px;white-space:nowrap}
-.cine-stage video{position:absolute;inset:0;z-index:3;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.1s ease;pointer-events:none;background:#140914}
+.real-photo-layer .crop{width:100%;height:100%;aspect-ratio:auto;border-radius:14px;border:1px solid rgba(245,207,160,.35)}
+.real-badge{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(16,6,15,.85);border:1px solid var(--line);color:#ffe6ef;padding:6px 15px;border-radius:99px;font-size:12.5px;white-space:nowrap}
+.cine-stage video{position:absolute;inset:0;z-index:3;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.1s ease;pointer-events:none;background:#120612}
 .cine-stage.show-video video{opacity:1}
 
+/* Tabs, Flip, Nicknames, Open When */
 .tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
-.tab-btn{border:1px solid #8a4e6b;background:#271224;color:#e6c2d2;border-radius:99px;padding:9px 18px;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;transition:.25s}
-.tab-btn.active{background:#7c294f;border-color:#f3b9cf;color:#fff}
+.tab-btn{border:1px solid var(--line);background:#240e21;color:#e6c2d2;border-radius:99px;padding:9px 18px;font:11.5px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;transition:.25s}
+.tab-btn.active{background:linear-gradient(145deg,#7c244b,#4d1530);border-color:var(--gold);color:#fff}
 .flip-wrap{perspective:1000px;cursor:pointer}
 .flip-inner{position:relative;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.22,.8,.22,1)}
 .flip-wrap.flipped .flip-inner{transform:rotateY(180deg)}
-.flip-front,.flip-back{backface-visibility:hidden;border:1px solid #7d4a64;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 14px 34px #0007}
-.flip-back{position:absolute;inset:0;transform:rotateY(180deg);display:grid;place-items:center;padding:18px;background:radial-gradient(circle,#4b1e39,#210d1e);text-align:center}
+.flip-front,.flip-back{backface-visibility:hidden;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 14px 34px #0007}
+.flip-back{position:absolute;inset:0;transform:rotateY(180deg);display:grid;place-items:center;padding:18px;background:radial-gradient(circle,#4b1a36,#1d0a1a);text-align:center}
 .flip-back p{margin:0;color:#ffe2ed;font-size:15px;line-height:1.68;font-style:italic}
 .names{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
-.pill{border:1px solid #8d526e;background:#2a1427;border-radius:99px;padding:8px 14px;color:#f6c8d9;font-size:14px;transition:.25s}
-.pill:hover,.pill.active{background:#6d284b;border-color:#f3b9cf;color:#fff}
-.nick-note,.env-box{max-width:600px;margin:14px auto 0;padding:14px 18px;border-radius:16px;background:rgba(44,20,40,.86);border:1px dashed #935372;color:#ffe2ed;font-style:italic;line-height:1.68}
+.pill{border:1px solid var(--line);background:#250f22;border-radius:99px;padding:8px 14px;color:#f6c8d9;font-size:14px;transition:.25s}
+.pill:hover,.pill.active{background:#6d2448;border-color:var(--gold);color:#fff}
+.nick-note,.env-box{max-width:600px;margin:14px auto 0;padding:14px 18px;border-radius:16px;background:rgba(38,14,34,.86);border:1px dashed rgba(245,207,160,.45);color:#ffe2ed;font-style:italic;line-height:1.68}
 .envelopes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.env-btn{border:1px solid #8a4e6b;background:linear-gradient(145deg,#3a1831,#220e1e);border-radius:16px;padding:15px 12px;color:#ffe4ee;transition:.25s;text-align:center}
-.env-btn.open{border-color:#f3b9cf;background:linear-gradient(145deg,#632346,#341328)}
+.env-btn{border:1px solid var(--line);background:linear-gradient(145deg,#3a1530,#1f0b1c);border-radius:16px;padding:15px 12px;color:#ffe4ee;transition:.25s;text-align:center}
+.env-btn.open{border-color:var(--gold);background:linear-gradient(145deg,#632044,#341126)}
 
-.panel{background:linear-gradient(145deg,rgba(44,20,40,.95),rgba(27,12,25,.95));border:1px solid var(--line);border-radius:24px;padding:clamp(20px,5vw,38px);box-shadow:0 24px 80px #0007}
+/* Letter & Voice Wave */
+.panel{background:linear-gradient(155deg,rgba(40,14,35,.94),rgba(20,7,18,.96));border:1px solid var(--line);border-radius:26px;padding:clamp(20px,5vw,38px);box-shadow:0 24px 80px #0008}
 .letter{font-size:17px;line-height:1.86;color:#f5dce6;text-align:left}
 .letter p{margin:0 0 14px}
-.urdu{font-size:20px;color:#ffd8e7;text-align:right;direction:rtl;padding:8px 14px;border-right:2px solid #d8759d;background:rgba(216,117,157,.07);border-radius:8px}
-.poetry{padding:12px 16px;border-left:2px solid var(--pink);background:rgba(243,185,207,.06);border-radius:0 12px 12px 0;color:#ffe2ed;font-style:italic}
-.voice-box{margin-top:20px;padding-top:16px;border-top:1px dashed #6f3c56;text-align:center}
+.urdu{font-size:20px;color:#ffd8e7;text-align:right;direction:rtl;padding:8px 14px;border-right:2px solid var(--gold);background:rgba(245,207,160,.06);border-radius:8px}
+.poetry{padding:12px 16px;border-left:2px solid var(--gold);background:rgba(245,207,160,.06);border-radius:0 12px 12px 0;color:#ffe2ed;font-style:italic}
+.voice-box{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);text-align:center}
+.wave{display:inline-flex;align-items:center;gap:4px;height:20px;margin-left:6px;vertical-align:middle}
+.wave span{width:3px;height:6px;background:var(--gold);border-radius:3px;transition:.2s}
+.playing-voice .wave span{animation:waveAnim .7s ease-in-out infinite alternate}
+.playing-voice .wave span:nth-child(2){animation-delay:.15s}.playing-voice .wave span:nth-child(3){animation-delay:.3s}.playing-voice .wave span:nth-child(4){animation-delay:.45s}
+@keyframes waveAnim{to{height:18px}}
 
-.cake-stage{position:relative;max-width:360px;margin:14px auto 10px;border:1px solid #7d4561;border-radius:24px;padding:22px 14px 16px;background:radial-gradient(ellipse at 50% 45%,#4b2038,#1e0d1c);touch-action:none;user-select:none}
+/* Cake, Scratch & Vouchers */
+.cake-stage{position:relative;max-width:360px;margin:14px auto 10px;border:1px solid var(--line);border-radius:24px;padding:22px 14px 16px;background:radial-gradient(ellipse at 50% 45%,#4b1c36,#190917);touch-action:none;user-select:none}
 #cakeKnife{transform:translateY(-85px) rotate(-18deg);opacity:0;transition:transform 1.1s cubic-bezier(.2,.85,.25,1),opacity .3s}
 #cakeSlice{transition:transform 1.2s cubic-bezier(.22,.8,.22,1) .7s}
 .cake-stage.sliced #cakeKnife{opacity:1;transform:translateY(52px) rotate(-8deg)}
@@ -135,7 +167,7 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
 @keyframes flicker{0%{transform:scaleY(1) skewX(-2deg)}100%{transform:scaleY(1.16) skewX(3deg)}}
 .cake-stage.blown .flame,.cake-stage.sliced .flame{opacity:0;transform:scale(0)}
 
-.scratch-wrap{position:relative;max-width:380px;height:150px;margin:16px auto;border-radius:18px;overflow:hidden;border:1px solid #d98eae;background:linear-gradient(145deg,#4f1d38,#280f22);display:grid;place-items:center;padding:16px;box-shadow:0 16px 40px #0007}
+.scratch-wrap{position:relative;max-width:380px;height:150px;margin:16px auto;border-radius:18px;overflow:hidden;border:1px solid var(--gold);background:linear-gradient(145deg,#4f1a36,#240c1e);display:grid;place-items:center;padding:16px;box-shadow:0 16px 40px #0007}
 .scratch-secret{color:#ffe6ef;font-size:16px;line-height:1.55}
 #scratchCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .7s ease}
 #scratchCanvas.done{opacity:0;pointer-events:none}
@@ -143,15 +175,11 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
 .gift-box{margin:22px auto 0;max-width:680px;animation:fadeUp .8s ease forwards}
 @keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .vouchers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
-.voucher{border:1px dashed #e29ab8;background:linear-gradient(145deg,#3a1831,#240e20);border-radius:16px;padding:14px 10px;color:#ffe4ee;transition:.3s;text-align:center}
-.voucher.claimed{background:linear-gradient(145deg,#732549,#42152c);border-style:solid;box-shadow:0 0 22px rgba(243,185,207,.3)}
-.v-title{font-size:15px;font-weight:bold;color:#ffd6e5;margin:6px 0}
+.voucher{border:1px dashed var(--gold);background:linear-gradient(145deg,#38142d,#1e0a1a);border-radius:16px;padding:14px 10px;color:#ffe4ee;transition:.3s;text-align:center}
+.voucher.claimed{background:linear-gradient(145deg,#732046,#3d1228);border-style:solid;box-shadow:0 0 22px rgba(245,207,160,.28)}
+.v-title{font-size:15px;font-weight:bold;color:#ffe0ec;margin:6px 0}
 .v-desc{font-size:12.5px;color:#dcc0cc;line-height:1.45}
-.v-status{display:inline-block;margin-top:8px;font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f3b9cf}
-
-.petal-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
-.petal{position:absolute;top:-30px;color:#f088ad;opacity:.7;animation:fallPetal linear infinite}
-@keyframes fallPetal{0%{transform:translateY(-20px) translateX(0) rotate(0);opacity:0}15%{opacity:.8}100%{transform:translateY(105vh) translateX(42px) rotate(250deg);opacity:0}}
+.v-status{display:inline-block;margin-top:8px;font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
 
 @media(max-width:680px){
   .grid,.grid-3,.envelopes,.vouchers{grid-template-columns:1fr}.screen{min-height:80svh;padding:52px 0}.btn{padding:11px 18px;font-size:15px}
@@ -161,15 +189,13 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
 </head>
 <body>
 
+<canvas id="starCanvas" aria-hidden="true"></canvas>
 <button type="button" class="sound-pill hidden" id="soundPill" onclick="toggleAudio()">🔊 Song On</button>
-<label class="sound-pick hidden" id="soundPick">Pick Song File <input type="file" id="songPicker" accept="audio/*" class="hidden"></label>
-<audio id="song" preload="auto" loop>
-  <source src="assets/music/our-song.mp3" type="audio/mpeg">
-  <source src="assets/our-song.mp3" type="audio/mpeg">
-</audio>
+
+<audio id="song" preload="auto" loop src="assets/music/our-song.mp3"></audio>
 <audio id="voiceNote" preload="metadata">
+  <source src="assets/music/anish-voice.mp3.mp3" type="audio/mpeg">
   <source src="assets/music/anish-voice.mp3" type="audio/mpeg">
-  <source src="assets/music/anish-voice.m4a" type="audio/mp4">
 </audio>
 
 <div id="lightbox" class="hidden" onclick="if(event.target===this)closeLightbox()">
@@ -177,56 +203,85 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
   <div class="lb-box"><div id="lbCrop" class="crop p11"></div><div class="cap" id="lbCap"></div></div>
 </div>
 
-<!-- 1. OPENING HEART SURPRISE -->
-<section class="screen center" id="intro">
-  <div class="bg-photo c-m1"></div>
-  <div class="wrap" style="max-width:600px">
-    <svg class="heart-svg" viewBox="0 0 100 90" aria-hidden="true">
-      <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f3b9cf"/><stop offset="55%" stop-color="#d8759d"/><stop offset="100%" stop-color="#8b2042"/></linearGradient></defs>
-      <path d="M50 84 C20 62 6 43 6 26 C6 13 17 4 29 4 C38 4 45 9 50 17 C55 9 62 4 71 4 C83 4 94 13 94 26 C94 43 80 62 50 84 Z" fill="url(#hg)"/>
+<!-- LOCK SCREEN (BIRTHDAY KEY TO UNLOCK: 04122005) -->
+<section id="lockScreen">
+  <div class="lock-card" id="lockCard">
+    <svg class="key-svg" viewBox="0 0 80 80" aria-hidden="true">
+      <defs><linearGradient id="kg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5cfa0"/><stop offset="55%" stop-color="#f6bed6"/><stop offset="100%" stop-color="#c44d79"/></linearGradient></defs>
+      <circle cx="40" cy="40" r="35" fill="none" stroke="url(#kg)" stroke-width="2" stroke-dasharray="4 4"/>
+      <path d="M40 24 C32 24 27 30 27 36 C27 42 32 47 37 48 L37 59 L43 59 L43 54 L47 54 L47 50 L43 50 L43 48 C48 47 53 42 53 36 C53 30 48 24 40 24 Z M40 31 C43 31 45 33 45 36 C45 39 43 41 40 41 C37 41 35 39 35 36 C35 33 37 31 40 31 Z" fill="url(#kg)"/>
     </svg>
-    <div class="eyebrow">4 December · From Anish, For Joya</div>
-    <h1 style="font-size:clamp(30px,6vw,50px);margin:14px 0">Ek chhota sa surprise<br><span class="script">meri sabse khaas ladki</span> ke liye…</h1>
-    <p class="lead">Meri Jaan, dil par click karo—humara gaana aur tumhara birthday surprise dono yahin se shuru honge.</p>
-    <button type="button" class="btn heart-glow" onclick="openHeart(this)">Press to Open My Heart ❤️</button>
+    <div class="eyebrow">Sirf Joya Ke Liye · Private Surprise</div>
+    <h1 style="font-size:clamp(28px,6vw,40px);margin:12px 0">Unlock My Heart 🔑</h1>
+    <p class="lead" style="font-size:15px;margin-bottom:10px">Aage jaane ke liye apni birthday date daalo, Mera Chand 🌙</p>
+    <input type="text" id="passInput" class="pass-input" placeholder="04122005" aria-label="Enter birthday date" onkeydown="if(event.key==='Enter')unlockSite()">
+    <div class="lock-err" id="lockErr"></div>
+    <button type="button" class="btn heart-glow" onclick="unlockSite()">Unlock My Surprise ❤️🔑</button>
+    <div class="hint" style="line-height:1.5">Hint: Woh sabse pyaara din jab mera Chand duniya mein aaya (DDMMYYYY)</div>
   </div>
 </section>
 
-<!-- 2. 20TH BIRTHDAY HERO & PORTRAITS -->
+<!-- MAIN UNLOCKED BIRTHDAY WORLD -->
+<main id="mainWorld" class="hidden">
+
+<!-- 1. 21ST BIRTHDAY HERO & 3 SIGNATURE PHOTOS -->
 <section class="screen center" id="hero">
   <div class="bg-photo c-full"></div>
   <div class="wrap">
-    <div class="badge-20">20 Years of Joya · 4 December 2006</div>
+    <div class="badge-21">21 Years of Joya · 4 December 2005</div>
     <h1>Happy Birthday,<br><span class="script">Meri Joya</span> ❤️</h1>
-    <p class="lead">Duniya ke liye aaj sirf ek tareekh hai… mere liye meri <strong>Jaan</strong>, meri <strong>Paroo</strong>, aur meri poori duniya ka din. — <em>Tumhara Anish</em></p>
-    <div class="grid" style="max-width:720px;margin:20px auto 0">
+    <p class="lead">Duniya ke liye aaj sirf ek tareekh hai… mere liye meri <strong>Jaan</strong>, meri <strong>Paroo</strong>, aur meri <strong>Masoom Si Laduuu</strong> ka din. — <em>Tumhara Anish</em></p>
+    <div class="grid-3" style="margin-top:20px">
       <div class="card" onclick="openZoom(this)"><div class="crop p34 c-joya"></div><div class="cap"><strong>Meri Masoom Si Jaan</strong> — Is muskurahat par mera poora din ban jaata hai.</div></div>
-      <div class="card" onclick="openZoom(this)"><div class="crop p34 c-anish"></div><div class="cap"><strong>Tumhara Anish</strong> — Jo hamesha tumhe aise hi muskurate dekhna chahta hai.</div></div>
+      <div class="card" onclick="openZoom(this)"><div class="crop p34 c-heart-real"></div><div class="cap"><strong>Humara Dil ♡</strong> — Haath se bana yeh chhota sa dil, bilkul sachcha.</div></div>
+      <div class="card" onclick="openZoom(this)"><div class="crop p34 c-anish"></div><div class="cap"><strong>Tumhara Anish</strong> — Jo hamesha tumhe aise hi khush dekhna chahta hai.</div></div>
     </div>
   </div>
 </section>
 
-<!-- 3. SINGLE-PHOTO MEMORY GALLERY -->
-<section class="screen" id="gallery">
-  <div class="bg-photo c-h3"></div>
+<!-- 2. ANISH'S MINI REELS -->
+<section class="screen" id="anish-reels">
+  <div class="bg-photo c-boy1"></div>
   <div class="wrap center">
-    <div class="eyebrow">humari chhoti si yaadein</div>
+    <div class="eyebrow">tumhara apna troublemaker</div>
+    <h2>Sirf Meri Paroo Ke Liye ♡</h2>
+    <p class="lead">Kabhi shaitaani, kabhi thoda sa pyaar — sab tumhare liye hi hai, Mera Baby.</p>
+    <div class="grid" style="max-width:680px;margin:18px auto 0">
+      <div class="card" style="cursor:default">
+        <video class="reel-vid" autoplay muted loop playsinline webkit-playsinline src="assets/videos/anish-mirror.mp4.mp4"></video>
+        <div class="cap">Tumhara Anish — jab mirror ke saamne tumhara khayal aaye ✨</div>
+      </div>
+      <div class="card" style="cursor:default">
+        <video class="reel-vid" autoplay muted loop playsinline webkit-playsinline src="assets/videos/anish-kiss.mp4.mp4"></video>
+        <div class="cap">Ek cute si flying kiss, sirf Meri Laduuu ke liye 😘</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SINGLE-PHOTO MEMORY GALLERY (NEW 8-PHOTO COLLAGE + FAVORITES) -->
+<section class="screen" id="gallery">
+  <div class="bg-photo c-n7"></div>
+  <div class="wrap center">
+    <div class="eyebrow">humari chhoti si duniya</div>
     <h2>Har Tasveer Ek Kahani 📸</h2>
     <div class="carousel" data-autoplay="3800">
       <button type="button" class="car-btn car-prev" aria-label="Previous">‹</button>
       <button type="button" class="car-btn car-next" aria-label="Next">›</button>
-      <div class="slides" id="gallerySlides">
-        <div class="slide active" onclick="openZoom(this)"><div class="crop p11 c-p1"></div><div class="slide-cap"><span class="slide-tag">Meri Laduuu</span>Chashme mein bhi utni hi pyaari lagti ho.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-m1"></div><div class="slide-cap"><span class="slide-tag">Meri Paroo</span>Tumhara mere kandhe par sar rakhna — sabse pyara sukoon.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-h1"></div><div class="slide-cap"><span class="slide-tag">Meri Jaan ❤️</span>Dhoop mein haathon ka dil — humari chhoti si nishani.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-hug2"></div><div class="slide-cap"><span class="slide-tag">Meri Masoom Si Jaan</span>Woh mehndi wale haath aur ek pyaara sa lamha.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-p2"></div><div class="slide-cap"><span class="slide-tag">Meri Bituuu</span>Rang-birange dupatte aur tumhari masoom ada.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-h3"></div><div class="slide-cap"><span class="slide-tag">Mera Bachha</span>Saath mein bitaye chhote-chhote haseen safar.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-h5"></div><div class="slide-cap"><span class="slide-tag">Mera Chand 🌙</span>Is smile par dil aaj bhi wahin ruk jaata hai.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-hug3"></div><div class="slide-cap"><span class="slide-tag">Mera Baby</span>Sukoon jab hum dono aise hi paas hote hain.</div></div>
-        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-boy1"></div><div class="slide-cap"><span class="slide-tag">Tumhara Anish</span>Sirf apni Laduuu ke liye ek cute sa flying kiss pose!</div></div>
+      <div class="slides">
+        <div class="slide active" onclick="openZoom(this)"><div class="crop p11 c-n7"></div><div class="slide-cap"><span class="slide-tag">Meri Jaan ❤️</span>Red saree mein tum aur mere baahon ka sukoon.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-n1"></div><div class="slide-cap"><span class="slide-tag">Meri Paroo</span>Staircase par woh pyaara sa tight hug.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-n5"></div><div class="slide-cap"><span class="slide-tag">Meri Laduuu</span>Peeche se thaam kar rakhna — mera favourite moment.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-n3"></div><div class="slide-cap"><span class="slide-tag">Meri Masoom Si Jaan</span>Bina kuch kahe, bas ek pyara sa forehead kiss.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-n4"></div><div class="slide-cap"><span class="slide-tag">Mera Bachha</span>Sar ke upar bhi dil, aur haathon mein bhi tum.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-n6"></div><div class="slide-cap"><span class="slide-tag">Mera Chand 🌙</span>Tumhari saadgi par dil har baar haara hai.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-n8"></div><div class="slide-cap"><span class="slide-tag">Meri Bituuu</span>Jab hum dono saath muskuraate hain.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-n2"></div><div class="slide-cap"><span class="slide-tag">Meri Masoom Si Paroo</span>Mere kandhe par tumhara sar — sabse sukoon bhara pal.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-sp1"></div><div class="slide-cap"><span class="slide-tag">Meri Laduuu</span>Apne stylish andaaz mein sabse pyaari ✨</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-h5"></div><div class="slide-cap"><span class="slide-tag">Mera Baby</span>Is close-up smile par aaj bhi waqt ruk jaata hai.</div></div>
+        <div class="slide" onclick="openZoom(this)"><div class="crop p11 c-hug2"></div><div class="slide-cap"><span class="slide-tag">Meri Jaan ❤️</span>Woh mehndi wale haath aur pyaar bhara lamha.</div></div>
       </div>
-      <div class="dots" id="galleryDots"></div>
+      <div class="dots"></div>
     </div>
     <div class="hint">SWIPE KARO · PHOTO PAR TAP KARKE ZOOM KARO</div>
   </div>
@@ -241,12 +296,12 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
     <div class="cine-stage" id="handStage">
       <canvas id="handCanvas"></canvas>
       <div class="real-photo-layer">
-        <div class="crop c-h2" id="handRealCrop"></div>
+        <div class="crop c-heart-real" id="handRealCrop"></div>
         <div class="real-badge">Humara Asli Haath — Hamesha Saath ❤️</div>
       </div>
       <video id="handVid" muted playsinline webkit-playsinline loop preload="metadata" src="assets/videos/hand.mp4"></video>
     </div>
-    <button type="button" class="btn" id="handBtn" onclick="startHandScene(this)">Press to Hold My Hand ❤️</button>
+    <button type="button" class="btn" onclick="startHandScene(this)">Press to Hold My Hand ❤️</button>
     <p class="lead" style="margin-top:8px">Haath pakda hai toh yunhi saath chalna, meri Jaan. Tumhara haath mere haath mein rahe, bas yehi khoobsurat sa ehsaas hai. — <em>Anish</em></p>
   </div>
 </section>
@@ -260,12 +315,12 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
     <div class="cine-stage" id="hugStage">
       <canvas id="hugCanvas"></canvas>
       <div class="real-photo-layer">
-        <div class="crop c-m4"></div>
+        <div class="crop c-n1" id="hugRealCrop"></div>
         <div class="real-badge">Tumhare Gale Lagkar Saara Sukoon Mil Jaata Hai 🤗❤️</div>
       </div>
       <video id="hugVid" muted playsinline webkit-playsinline loop preload="metadata" src="assets/videos/hug.mp4"></video>
     </div>
-    <button type="button" class="btn" id="hugBtn" onclick="startHugScene(this)">Press for a Hug, Meri Jaan</button>
+    <button type="button" class="btn" onclick="startHugScene(this)">Press for a Hug, Meri Jaan</button>
     <p class="lead" style="margin-top:8px">Meri Laduuu, tumhare gale lagkar main apni saari thakan bhool jaata. ❤️</p>
   </div>
 </section>
@@ -279,12 +334,12 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
     <div class="cine-stage" id="kissStage">
       <canvas id="kissCanvas"></canvas>
       <div class="real-photo-layer">
-        <div class="crop c-m2"></div>
+        <div class="crop c-n3" id="kissRealCrop"></div>
         <div class="real-badge">Sirf Meri Masoom Si Jaan Ke Liye 😘❤️</div>
       </div>
       <video id="kissVid" muted playsinline webkit-playsinline loop preload="metadata" src="assets/videos/kiss.mp4"></video>
     </div>
-    <button type="button" class="btn" id="kissBtn" onclick="startKissScene(this)">Press for a Kiss, Meri Masoom Si Jaan</button>
+    <button type="button" class="btn" onclick="startKissScene(this)">Press for a Kiss, Meri Masoom Si Jaan</button>
     <p class="lead" style="margin-top:8px">Ummmmmaaaaa! 😘 Ek kiss meri Laduuu ke liye, ek meri Bituuu ke liye, aur dher saari meri Jaan ke liye. ❤️</p>
   </div>
 </section>
@@ -302,9 +357,9 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
     </div>
     <div id="tabFlip" class="tab-pane">
       <div class="grid-3">
-        <div class="flip-wrap" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><div class="crop p34 c-h5"></div><div class="cap">Tap to flip ♡</div></div><div class="flip-back"><p>“Tumhari aankhon mein jo masoomiyat hai na Meri Paroo, woh mujhe har baar tumhare aur kareeb le aati hai.”</p></div></div></div>
+        <div class="flip-wrap" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><div class="crop p34 c-n7"></div><div class="cap">Tap to flip ♡</div></div><div class="flip-back"><p>“Tumhari aankhon mein jo masoomiyat hai na Meri Paroo, woh mujhe har baar tumhare aur kareeb le aati hai.”</p></div></div></div>
         <div class="flip-wrap" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><div class="crop p34 c-m3"></div><div class="cap">Tap to flip ♡</div></div><div class="flip-back"><p>“Chahe din kitna bhi thakaan bhara ho, tumhari ek muskurahat dekh kar lagta hai sab theek hai.”</p></div></div></div>
-        <div class="flip-wrap" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><div class="crop p34 c-p4"></div><div class="cap">Tap to flip ♡</div></div><div class="flip-back"><p>“Tum meri Laduuu ho, meri Bituuu ho… aur sach kahun toh mera sabse pyara sukoon ho.”</p></div></div></div>
+        <div class="flip-wrap" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="flip-front"><div class="crop p34 c-sp2"></div><div class="cap">Tap to flip ♡</div></div><div class="flip-back"><p>“Tum meri Laduuu ho, meri Bituuu ho… aur sach kahun toh mera sabse pyara sukoon ho.”</p></div></div></div>
       </div>
     </div>
     <div id="tabNick" class="tab-pane hidden">
@@ -332,7 +387,7 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
   </div>
 </section>
 
-<!-- 8. LOVE LETTER + OPTIONAL VOICE NOTE -->
+<!-- 8. LOVE LETTER + 27s ANISH VOICE NOTE (WITH CLEAN VOICE FILTER) -->
 <section class="screen" id="letter">
   <div class="bg-photo c-p4"></div>
   <div class="wrap">
@@ -346,12 +401,16 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
         <p class="urdu">تم میرے دل کا وہ سکون ہو جسے لفظوں میں بیان کرنا آسان نہیں۔</p>
         <p class="poetry">Na chaand ki khwahish hai, na sitaaron ki talab,<br>Mere hisse mein tum aa jao, bas itni si hai talab.</p>
         <p>Meri dua hai tumhari zindagi mein hamesha sukoon rahe, tumhare khwaab poore hon, aur tumhari aankhon ki chamak kabhi kam na ho.</p>
-        <p>Happy Birthday, meri Laduuu. Hamesha aise hi muskurati rehna.</p>
+        <p>Happy 21st Birthday, meri Laduuu. Hamesha aise hi muskurati rehna.</p>
         <p class="script">Tumhara… Anish ♡</p>
       </div>
-      <div class="voice-box hidden" id="voiceWrap">
-        <div class="eyebrow" style="margin-bottom:8px">a small voice note for you</div>
-        <button type="button" class="btn" id="voiceBtn" onclick="toggleVoice()">🎙️ Sunogi? Anish ne kuch kaha hai</button>
+      <div class="voice-box" id="voiceWrap">
+        <div class="eyebrow" style="margin-bottom:8px">anish ki aawaz · 0:27</div>
+        <button type="button" class="btn heart-glow" id="voiceBtn" onclick="toggleVoice()">
+          🎙️ Sunogi? Anish ne kuch kaha hai
+          <span class="wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        </button>
+        <div class="hint" id="voiceHint">GAANA HALKA CHALTA RAHEGA · VOICE SAAF SUNAI DEGI</div>
       </div>
     </div>
   </div>
@@ -359,26 +418,25 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
 
 <!-- 9. BLOW CANDLES -> UP-TO-DOWN CAKE SLICE -> SCRATCH CARD GIFT -->
 <section class="screen" id="finale">
-  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
   <div class="wrap center" style="z-index:2">
-    <div class="eyebrow">4 december · 20th birthday wish</div>
+    <div class="eyebrow">4 december 2005 · 21st birthday wish</div>
     <h2>Make a Wish & Cut Your Cake 🎂</h2>
     <p class="lead" id="cakeSub">Pehle candles bujhakar ek wish maango, phir cake par <strong>upar se neeche</strong> swipe karo!</p>
 
     <div class="cake-stage" id="cakeStage">
       <svg viewBox="0 0 260 210" width="250" height="200" style="display:block;margin:auto;overflow:visible" role="img" aria-label="Birthday cake">
         <ellipse cx="130" cy="186" rx="102" ry="13" fill="#471e37"/>
-        <rect x="48" y="122" width="164" height="58" rx="14" fill="#6f2241" stroke="#f3b9cf" stroke-opacity=".4"/>
-        <path d="M48 134 Q68 150 88 134 T128 134 T168 134 T212 134 L212 122 L48 122 Z" fill="#f3b9cf"/>
-        <rect x="72" y="80" width="116" height="44" rx="12" fill="#993056" stroke="#ffd8e7" stroke-opacity=".45"/>
-        <path d="M72 90 Q90 103 108 90 T144 90 T188 90 L188 80 L72 80 Z" fill="#ffe4ee"/>
+        <rect x="48" y="122" width="164" height="58" rx="14" fill="#6f2241" stroke="#f5cfa0" stroke-opacity=".4"/>
+        <path d="M48 134 Q68 150 88 134 T128 134 T168 134 T212 134 L212 122 L48 122 Z" fill="#f6bed6"/>
+        <rect x="72" y="80" width="116" height="44" rx="12" fill="#993056" stroke="#f5cfa0" stroke-opacity=".45"/>
+        <path d="M72 90 Q90 103 108 90 T144 90 T188 90 L188 80 L72 80 Z" fill="#ffe8f0"/>
         <g id="cakeSlice">
-          <polygon points="130,122 178,122 178,178 130,178" fill="#82294c" stroke="#f3b9cf" stroke-opacity=".5"/>
-          <rect x="132" y="144" width="44" height="7" fill="#f3b9cf" opacity=".85"/>
+          <polygon points="130,122 178,122 178,178 130,178" fill="#82294c" stroke="#f5cfa0" stroke-opacity=".5"/>
+          <rect x="132" y="144" width="44" height="7" fill="#f6bed6" opacity=".85"/>
           <polygon points="130,80 168,80 168,122 130,122" fill="#b43c67"/>
         </g>
         <rect x="97" y="48" width="7" height="32" rx="3" fill="#ffe3ed"/>
-        <rect x="126" y="44" width="7" height="36" rx="3" fill="#f3b9cf"/>
+        <rect x="126" y="44" width="7" height="36" rx="3" fill="#f5cfa0"/>
         <rect x="155" y="48" width="7" height="32" rx="3" fill="#ffe3ed"/>
         <path class="flame" d="M100.5 28 C106 36 106 44 100.5 47 C95 44 95 36 100.5 28 Z" fill="#ffcf70"/>
         <path class="flame" d="M129.5 24 C135 32 135 40 129.5 43 C124 40 124 32 129.5 24 Z" fill="#ffcf70"/>
@@ -399,7 +457,7 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
         <h2 style="margin-top:6px">Anish Ka Secret Surprise 🪙</h2>
         <div class="scratch-wrap" id="scratchWrap">
           <div class="scratch-secret">
-            <strong>Happy 20th Birthday, Meri Joya ❤️</strong><br>
+            <strong>Happy 21st Birthday, Meri Joya ❤️</strong><br>
             <span class="script" style="color:#ffd8e7">Allah tumhari har dua qubool kare — neeche tumhare special gifts hain! 🎁</span>
           </div>
           <canvas id="scratchCanvas"></canvas>
@@ -427,18 +485,48 @@ h2{font-size:clamp(25px,4.8vw,40px);font-weight:400;color:#ffe5ee;margin:10px 0 
     </div>
   </div>
 </section>
+</main>
 
 <script>
 var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var song = document.getElementById('song'), voice = document.getElementById('voiceNote'), wasSongPlaying = false;
+var song = document.getElementById('song'), voice = document.getElementById('voiceNote');
+var isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent||'');
+var voiceAudioCtx = null, voiceFiltered = false;
+
+/* Ambient Starlight, Floating Hearts & Petals Background */
+(function(){
+  var c=document.getElementById('starCanvas');
+  if(!c||reduceMotion) return;
+  var ctx=c.getContext('2d'), stars=[], petals=[], W=0, H=0;
+  function resize(){W=c.width=window.innerWidth; H=c.height=window.innerHeight;}
+  resize(); window.addEventListener('resize',resize);
+  for(var i=0;i<42;i++) stars.push({x:Math.random(),y:Math.random(),r:0.6+Math.random()*1.6,p:Math.random()*6.28,sp:0.015+Math.random()*0.025});
+  for(var j=0;j<14;j++) petals.push({x:Math.random(),y:Math.random(),s:11+Math.random()*8,sp:0.0005+Math.random()*0.0008,sw:Math.random()*6.28,ic:j%3===0?'♡':(j%3===1?'🌸':'✦')});
+  function loop(){
+    ctx.clearRect(0,0,W,H);
+    stars.forEach(function(s){
+      s.p+=s.sp; var a=0.2+0.55*(0.5+0.5*Math.sin(s.p));
+      ctx.fillStyle='rgba(245,207,160,'+a+')';
+      ctx.beginPath(); ctx.arc(s.x*W,s.y*H,s.r,0,Math.PI*2); ctx.fill();
+    });
+    petals.forEach(function(p){
+      p.y+=p.sp; p.sw+=0.018; if(p.y>1.05){p.y=-0.05;p.x=Math.random();}
+      ctx.globalAlpha=0.28; ctx.fillStyle='#f6bed6'; ctx.font=p.s+'px Georgia';
+      ctx.fillText(p.ic,(p.x*W)+Math.sin(p.sw)*16,p.y*H);
+    });
+    ctx.globalAlpha=1;
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
 
 function spawnBurst(x,y,count){
   if(reduceMotion) return;
   try{
-    var icons=['❤️','♡','💗','✨','🌹','🎉'];
-    for(var i=0;i<(count||24);i++){
+    var icons=['❤️','♡','💗','✨','🌹','🌸'];
+    for(var i=0;i<(count||26);i++){
       var p=document.createElement('span'); p.className='particle'; p.textContent=icons[i%icons.length];
-      var a=(Math.PI*2*i)/(count||24)+Math.random()*0.4, d=80+Math.random()*175;
+      var a=(Math.PI*2*i)/(count||26)+Math.random()*0.4, d=85+Math.random()*185;
       p.style.left=x+'px'; p.style.top=y+'px'; p.style.fontSize=(15+Math.random()*14)+'px';
       p.style.setProperty('--tx',Math.cos(a)*d+'px'); p.style.setProperty('--ty',(Math.sin(a)*d-45)+'px');
       p.style.setProperty('--rot',(Math.random()*240-120)+'deg');
@@ -448,84 +536,104 @@ function spawnBurst(x,y,count){
   }catch(e){}
 }
 
+/* Lock Screen Unlock (Accepts 04122005 / 04-12-2005 / 04/12/2005 / 4 Dec 2005) */
+function unlockSite(){
+  var inp=document.getElementById('passInput'), card=document.getElementById('lockCard'), err=document.getElementById('lockErr');
+  var raw=(inp.value||'').trim().toLowerCase(), dig=raw.replace(/[^0-9]/g,'');
+  var ok=(dig==='04122005'||dig==='4122005'||dig==='041205'||dig==='20051204'||raw.indexOf('4 dec')!==-1||raw.indexOf('4dec')!==-1);
+  if(!ok){
+    err.textContent='Aww, apni birthday date daalo Mera Chand 🌙 (jaise 04122005)';
+    card.classList.remove('shake'); void card.offsetWidth; card.classList.add('shake');
+    return;
+  }
+  err.textContent='';
+  card.classList.add('unlocked');
+  var r=card.getBoundingClientRect();
+  spawnBurst(r.left+r.width/2,r.top+r.height/2,36);
+  startSongAuto();
+  setTimeout(function(){
+    document.getElementById('lockScreen').classList.add('hidden');
+    document.getElementById('mainWorld').classList.remove('hidden');
+    window.scrollTo({top:0,behavior:'smooth'});
+    initCarousels();
+    drawHandStage(0.05); drawHugStage(0.05); drawKissStage(0.05);
+  },650);
+}
+
 function startSongAuto(){
   try{
-    var pill=document.getElementById('soundPill'), pick=document.getElementById('soundPick');
+    var pill=document.getElementById('soundPill');
+    song.volume=1;
     var pr=song.play();
     if(pr&&pr.then){
-      pr.then(function(){pill.classList.remove('hidden');pill.textContent='🔊 Song On';pick.classList.add('hidden');})
-        .catch(function(){pill.classList.remove('hidden');pill.textContent='🔇 Tap for Song';pick.classList.remove('hidden');});
+      pr.then(function(){pill.classList.remove('hidden');pill.textContent='🔊 Song On';})
+        .catch(function(){pill.classList.remove('hidden');pill.textContent='🔇 Tap for Song';});
     }
   }catch(e){}
 }
 
 function toggleAudio(){
-  var pill=document.getElementById('soundPill'), pick=document.getElementById('soundPick');
+  var pill=document.getElementById('soundPill');
   if(song.paused){
-    song.play().then(function(){pill.textContent='🔊 Song On';pick.classList.add('hidden');})
-      .catch(function(){pill.textContent='Pick song below';pick.classList.remove('hidden');});
+    song.play().then(function(){pill.textContent='🔊 Song On';}).catch(function(){});
   }else{song.pause();pill.textContent='🔇 Paused';}
 }
 
-document.getElementById('songPicker').addEventListener('change',function(e){
-  var f=e.target.files[0]; if(!f) return;
-  song.src=URL.createObjectURL(f); song.play();
-  document.getElementById('soundPill').textContent='🔊 Song On';
-  document.getElementById('soundPick').classList.add('hidden');
+/* Voice Note with Web Audio Noise Filter + Background Song Ducking */
+function setupVoiceFilter(){
+  if(voiceFiltered || !window.AudioContext && !window.webkitAudioContext) return;
+  try{
+    var AC=window.AudioContext||window.webkitAudioContext;
+    voiceAudioCtx=new AC();
+    var src=voiceAudioCtx.createMediaElementSource(voice);
+    var hp=voiceAudioCtx.createBiquadFilter(); hp.type='highpass'; hp.frequency.value=135;
+    var lp=voiceAudioCtx.createBiquadFilter(); lp.type='lowpass'; lp.frequency.value=6200;
+    var comp=voiceAudioCtx.createDynamicsCompressor();
+    var gain=voiceAudioCtx.createGain(); gain.gain.value=1.25;
+    src.connect(hp); hp.connect(lp); lp.connect(comp); comp.connect(gain); gain.connect(voiceAudioCtx.destination);
+    voiceFiltered=true;
+  }catch(e){}
+}
+
+var wasSongPlaying=false;
+voice.addEventListener('ended',function(){
+  var box=document.getElementById('voiceWrap'), btn=document.getElementById('voiceBtn');
+  box.classList.remove('playing-voice');
+  btn.innerHTML='🎙️ Sunogi? Anish ne kuch kaha hai <span class="wave"><span></span><span></span><span></span><span></span></span>';
+  if(isIOS && wasSongPlaying){song.play().catch(function(){});}
+  else{song.volume=1;}
 });
 
-if(voice){
-  voice.addEventListener('loadedmetadata',function(){document.getElementById('voiceWrap').classList.remove('hidden');});
-  voice.addEventListener('ended',function(){
-    document.getElementById('voiceBtn').textContent='🎙️ Sunogi? Anish ne kuch kaha hai';
-    if(wasSongPlaying) song.play().catch(function(){});
-  });
-}
 function toggleVoice(){
-  var btn=document.getElementById('voiceBtn');
+  var box=document.getElementById('voiceWrap'), btn=document.getElementById('voiceBtn');
+  setupVoiceFilter();
+  if(voiceAudioCtx && voiceAudioCtx.state==='suspended') voiceAudioCtx.resume();
   if(voice.paused){
-    wasSongPlaying=!song.paused; if(wasSongPlaying) song.pause();
-    voice.play(); btn.textContent='⏸ Pause Voice Note';
+    wasSongPlaying=!song.paused;
+    if(isIOS && wasSongPlaying){song.pause();}
+    else{song.volume=0.14;}
+    voice.play().then(function(){
+      box.classList.add('playing-voice');
+      btn.innerHTML='⏸ Pause Anish’s Voice <span class="wave"><span></span><span></span><span></span><span></span></span>';
+    }).catch(function(){song.volume=1;});
   }else{
-    voice.pause(); btn.textContent='🎙️ Resume Voice Note';
-    if(wasSongPlaying) song.play().catch(function(){});
+    voice.pause(); box.classList.remove('playing-voice');
+    btn.innerHTML='🎙️ Resume Voice Note <span class="wave"><span></span><span></span><span></span><span></span></span>';
+    if(isIOS && wasSongPlaying){song.play().catch(function(){});}
+    else{song.volume=1;}
   }
 }
 
-function openHeart(btn){
-  var r=btn.getBoundingClientRect();
-  spawnBurst(r.left+r.width/2,r.top+r.height/2,30);
-  startSongAuto();
-  setTimeout(function(){var h=document.getElementById('hero');if(h)h.scrollIntoView({behavior:'smooth'});},360);
-}
-
+/* Lightbox */
 function openZoom(card){
   var crop=card.querySelector('.crop'), cap=card.querySelector('.cap,.slide-cap');
   if(!crop) return;
-  var lbCrop=document.getElementById('lbCrop');
-  var cMatch=(crop.className.match(/c-[a-z0-9]+/)||['c-full'])[0];
-  lbCrop.className='crop p11 '+cMatch;
+  var cMatch=(crop.className.match(/c-[a-z0-9-]+/)||['c-full'])[0];
+  document.getElementById('lbCrop').className='crop p11 '+cMatch;
   document.getElementById('lbCap').textContent=cap?cap.textContent:'';
   document.getElementById('lightbox').classList.remove('hidden');
 }
 function closeLightbox(){document.getElementById('lightbox').classList.add('hidden');}
-
-(function(){
-  var testImg=new Image();
-  testImg.onload=function(){
-    var slides=document.getElementById('gallerySlides');
-    if(slides){
-      [['c-sp1','Meri Laduuu','Apne sabse pyare andaz mein ♡'],['c-sp2','Mera Baby','Simple, natural aur sabse pyaari ✨']].forEach(function(it){
-        var d=document.createElement('div'); d.className='slide'; d.onclick=function(){openZoom(this);};
-        d.innerHTML='<div class="crop p11 '+it[0]+'"></div><div class="slide-cap"><span class="slide-tag">'+it[1]+'</span>'+it[2]+'</div>';
-        slides.appendChild(d);
-      });
-    }
-    initCarousels();
-  };
-  testImg.onerror=function(){initCarousels();};
-  testImg.src='assets/photos/special-collage.jpg';
-})();
 
 function initCarousels(){
   document.querySelectorAll('.carousel').forEach(function(car){
@@ -552,7 +660,7 @@ function initCarousels(){
   });
 }
 
-/* ====== PUUUNG-STYLE ANIMATION -> PHOTO -> 10s MUTED VIDEO ====== */
+/* ====== PUUUNG ANIMATION -> PHOTO -> 10s MUTED VIDEO ====== */
 function prepCanvas(id){
   var c=document.getElementById(id), dpr=Math.min(window.devicePixelRatio||1,2), w=600, h=450;
   c.width=w*dpr; c.height=h*dpr;
@@ -645,17 +753,11 @@ function drawKissStage(t){
 
 var stageTimers = {handStage:[], hugStage:[], kissStage:[]};
 function playThreeStep(drawFn, stageId, vidId, startAt, btn, doneLabel){
-  stageTimers[stageId].forEach(clearTimeout);
-  stageTimers[stageId] = [];
+  stageTimers[stageId].forEach(clearTimeout); stageTimers[stageId]=[];
   var st=document.getElementById(stageId), vid=document.getElementById(vidId), start=null;
   st.classList.remove('show-real','show-video');
-  // Unlock muted video synchronously inside user tap so mobile Safari/Chrome allows later play
   if(vid){
-    try{
-      vid.pause(); vid.muted=true; vid.currentTime=startAt||0;
-      var up=vid.play();
-      if(up&&up.then) up.then(function(){vid.pause();vid.currentTime=startAt||0;}).catch(function(){});
-    }catch(e){}
+    try{vid.pause();vid.muted=true;vid.currentTime=startAt||0;var up=vid.play();if(up&&up.then)up.then(function(){vid.pause();vid.currentTime=startAt||0;}).catch(function(){});}catch(e){}
   }
   function step(ts){
     if(!start) start=ts;
@@ -664,21 +766,13 @@ function playThreeStep(drawFn, stageId, vidId, startAt, btn, doneLabel){
     if(t<1){requestAnimationFrame(step);}
     else{
       st.classList.add('show-real');
-      // After 2.8s of Real Photo -> Play 10s Muted Video
       stageTimers[stageId].push(setTimeout(function(){
         if(btn) btn.textContent=doneLabel;
         if(vid && vid.networkState!==3){
           try{
             vid.muted=true; vid.currentTime=startAt||0;
             var vp=vid.play();
-            if(vp&&vp.then){
-              vp.then(function(){
-                st.classList.add('show-video');
-                stageTimers[stageId].push(setTimeout(function(){
-                  vid.pause(); st.classList.remove('show-video');
-                },10000));
-              }).catch(function(){});
-            }
+            if(vp&&vp.then){vp.then(function(){st.classList.add('show-video');stageTimers[stageId].push(setTimeout(function(){vid.pause();st.classList.remove('show-video');},10000));}).catch(function(){});}
           }catch(e){}
         }
       },2800));
@@ -687,19 +781,23 @@ function playThreeStep(drawFn, stageId, vidId, startAt, btn, doneLabel){
   requestAnimationFrame(step);
 }
 
-var handPhotoFlip=0;
+var handFlip=0, hugFlip=0, kissFlip=0;
 function startHandScene(btn){
-  var crops=['c-h2','c-h4','c-h1'];
-  document.getElementById('handRealCrop').className='crop '+crops[handPhotoFlip%crops.length];
-  handPhotoFlip++;
+  var crops=['c-heart-real','c-h2','c-h4'];
+  document.getElementById('handRealCrop').className='crop '+crops[handFlip%crops.length]; handFlip++;
   playThreeStep(drawHandStage,'handStage','handVid',0,btn,'♡ Replay Handshake');
 }
-function startHugScene(btn){playThreeStep(drawHugStage,'hugStage','hugVid',0.4,btn,'♡ Hug Again');}
+function startHugScene(btn){
+  var crops=['c-n1','c-n7','c-m4'];
+  document.getElementById('hugRealCrop').className='crop '+crops[hugFlip%crops.length]; hugFlip++;
+  playThreeStep(drawHugStage,'hugStage','hugVid',0.4,btn,'♡ Hug Again');
+}
 function startKissScene(btn){
+  var crops=['c-n3','c-m2'];
+  document.getElementById('kissRealCrop').className='crop '+crops[kissFlip%crops.length]; kissFlip++;
   var r=btn.getBoundingClientRect(); spawnBurst(r.left+r.width/2,r.top,14);
   playThreeStep(drawKissStage,'kissStage','kissVid',0,btn,'💋 Kiss Again');
 }
-drawHandStage(0.05); drawHugStage(0.05); drawKissStage(0.05);
 
 function switchTab(btn,paneId){
   document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
@@ -733,7 +831,7 @@ function sliceCake(btn){
   var st=document.getElementById('cakeStage');
   st.classList.remove('sliced'); void st.offsetWidth; st.classList.add('blown','sliced');
   document.getElementById('cakeHint').textContent='🎂 CAKE CUT HO GAYA! ❤️';
-  if(btn) btn.textContent='🎉 Happy 20th Birthday, Meri Joya ❤️';
+  if(btn) btn.textContent='🎉 Happy 21st Birthday, Meri Joya ❤️';
   var r=st.getBoundingClientRect(); spawnBurst(r.left+r.width/2,r.top+r.height/2,34);
   setTimeout(function(){document.getElementById('scratchBox').classList.remove('hidden');initScratch();},900);
 }
@@ -785,18 +883,8 @@ function claimVoucher(card){
 
 function sendSmile(btn){
   document.getElementById('smileReply').classList.remove('hidden');
-  var r=btn.getBoundingClientRect(); spawnBurst(r.left+r.width/2,r.top,28);
+  var r=btn.getBoundingClientRect(); spawnBurst(r.left+r.width/2,r.top,30);
   btn.textContent='Smile Sent to Anish ❤️';
-}
-
-if(!reduceMotion){
-  var layer=document.getElementById('petalLayer'), pt=['🌹','🌸','♡','💗'];
-  for(var i=0;i<14;i++){
-    var sp=document.createElement('span'); sp.className='petal'; sp.textContent=pt[i%pt.length];
-    sp.style.left=(Math.random()*95)+'%'; sp.style.fontSize=(14+Math.random()*11)+'px';
-    sp.style.animationDuration=(7+Math.random()*7)+'s'; sp.style.animationDelay=(-Math.random()*9)+'s';
-    layer.appendChild(sp);
-  }
 }
 </script>
 </body>
